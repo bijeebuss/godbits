@@ -1,0 +1,3 @@
+[submodule "holy-llama-cpp"]
+	path = holy-llama-cpp
+	url = https://github.com/bijeebuss/holy-llama.cpp

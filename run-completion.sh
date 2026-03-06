@@ -1,0 +1,1 @@
+./holy-llama-cpp/build/bin/llama-completion -m ./holy-llama-cpp/models/Qwen2.5-14B-Q4_K_M.gguf -f SystemPrompt.md --temp 1 -no-cnv
